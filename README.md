@@ -90,7 +90,27 @@ const roy = {
 
 Open-source AI interview copilot & meeting assistant. Real-time transcription, AI-suggested answers, screenshot reasoning. BYO API key, or run fully offline with Ollama. macOS + Windows.
 
-- ⭐ **35** stars | 🔀 **10** forks
+- ⭐ **35** stars | 🔀 **11** forks
+- 📅 Last updated: November 2026
+
+---
+
+### ⚡ [qwen-ane-llm](https://github.com/royisme/qwen-ane-llm)
+**C++**
+
+High-performance LLM inference on Apple Neural Engine with OpenAI-compatible API
+
+- ⭐ **2** stars | 🔀 **0** forks
+- 📅 Last updated: November 2026
+
+---
+
+### 🐍 [qwen-speech-mlx](https://github.com/royisme/qwen-speech-mlx)
+**Python**
+
+Local TTS + ASR services for Apple Silicon, powered by Qwen3 and MLX
+
+- ⭐ **1** stars | 🔀 **0** forks
 - 📅 Last updated: November 2026
 
 ---
@@ -102,26 +122,6 @@ Enterprise knowledge management platform with Neo4j graph database, multi-interf
 
 - ⭐ **7** stars | 🔀 **2** forks
 - 📅 Last updated: August 2026
-
----
-
-### 🔷 [lingo](https://github.com/royisme/lingo)
-**TypeScript • Bilingual • Claude Code • Claude Code Plugin • I18N • Language Learning**
-
-Learn a language while you code: translations under your prompts and Claude's replies, plus a live preview while you type.
-
-- ⭐ **0** stars | 🔀 **0** forks
-- 📅 Last updated: November 2026
-
----
-
-### 🐍 [membox](https://github.com/royisme/membox)
-**Python**
-
-Local knowledge graph + RAG memory layer for coding agents (research/experimental)
-
-- ⭐ **0** stars | 🔀 **0** forks
-- 📅 Last updated: November 2026
 
 ---
 
