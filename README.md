@@ -90,7 +90,17 @@ const roy = {
 
 Open-source AI interview copilot & meeting assistant. Real-time transcription, AI-suggested answers, screenshot reasoning. BYO API key, or run fully offline with Ollama. macOS + Windows.
 
-- ⭐ **37** stars | 🔀 **13** forks
+- ⭐ **38** stars | 🔀 **14** forks
+- 📅 Last updated: December 2026
+
+---
+
+### 🐍 [sake](https://github.com/royisme/sake)
+**Python**
+
+Asynchronous, multi-provider terminal coding agent with cache-safe memory and composable extensions.
+
+- ⭐ **0** stars | 🔀 **0** forks
 - 📅 Last updated: December 2026
 
 ---
@@ -112,16 +122,6 @@ Local TTS + ASR services for Apple Silicon, powered by Qwen3 and MLX
 
 - ⭐ **1** stars | 🔀 **0** forks
 - 📅 Last updated: November 2026
-
----
-
-### 🐍 [codebase-rag](https://github.com/royisme/codebase-rag)
-**Python**
-
-Enterprise knowledge management platform with Neo4j graph database, multi-interface   architecture (MCP/Web/REST), and intelligent code analysis
-
-- ⭐ **7** stars | 🔀 **2** forks
-- 📅 Last updated: August 2026
 
 ---
 
