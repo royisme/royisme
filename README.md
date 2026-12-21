@@ -90,7 +90,7 @@ const roy = {
 
 Open-source AI interview copilot & meeting assistant. Real-time transcription, AI-suggested answers, screenshot reasoning. BYO API key, or run fully offline with Ollama. macOS + Windows.
 
-- ⭐ **38** stars | 🔀 **14** forks
+- ⭐ **41** stars | 🔀 **14** forks
 - 📅 Last updated: December 2026
 
 ---
