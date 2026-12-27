@@ -27,7 +27,7 @@ jobs:
         run: python3 scripts/build_profile.py
 
       - name: Validate SVG XML
-        run: xmllint --noout assets/*.svg
+        run: python3 -c "import glob, xml.etree.ElementTree as ET; [ET.parse(p) for p in sorted(glob.glob('assets/*.svg'))]"
 
       - name: Commit and push if changed
         run: |

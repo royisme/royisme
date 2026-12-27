@@ -15,7 +15,7 @@ Refresh live metrics, flagship cards, and latest activity locally:
 
 ```bash
 GH_TOKEN=$(gh auth token) python3 scripts/build_profile.py
-xmllint --noout assets/*.svg
+python3 -c "import glob, xml.etree.ElementTree as ET; [ET.parse(p) for p in sorted(glob.glob('assets/*.svg'))]"
 ```
 
 Rebuild the static Hero and embedded font subsets (only needed when Hero copy or fonts change):
