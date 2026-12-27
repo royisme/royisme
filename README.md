@@ -1,221 +1,80 @@
-<div align="center">
+<a href="https://royzhu.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" width="100%" alt="Roy Zhu — Big systems taught me to build small ones. AI engineering, agentic coding, on-device LLM on Apple Silicon.">
+  </picture>
+</a>
 
-<!-- Dynamic Typing Animation -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=38BDF8&center=true&vCenter=true&width=940&lines=Hi+%F0%9F%91%8B+I'm+Roy+(Shaoqing)+Zhu;Software+Engineer+%7C+16%2B+Years+Experience;Full-Stack+Developer+%7C+System+Architect;Cloud+%26+Data+Solutions+Specialist" alt="Typing SVG" />
+Software engineer in Waterloo, ON. After 16 years building large-scale enterprise systems, I now build small, sharp tools for AI engineering: agentic coding, MCP protocols, and on-device LLM & speech inference on Apple Silicon.
 
-<h3>🚀 Building scalable enterprise systems that drive business value</h3>
+`Python` · `TypeScript` · `C++` · `Go` · `MLX` · `Neo4j` · `MCP` · `Electron`
 
-<p>
-  <a href="https://linkedin.com/in/shaoqing-zhu"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:imroybox@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=royisme&color=38bdf8&style=for-the-badge&label=Profile+Views" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg">
+  <img src="assets/metrics-light.svg" width="100%" alt="GitHub activity over the last 12 months">
+</picture>
 
-</div>
+### Featured
 
----
+<a href="https://github.com/royisme/pikabaka">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-pikabaka-dark.svg">
+    <img src="assets/card-pikabaka-light.svg" width="100%" alt="pikabaka — Open-source AI copilot for interviews and meetings">
+  </picture>
+</a>
 
-## 👨‍💻 About Me
+<a href="https://github.com/royisme/sake">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-sake-dark.svg">
+    <img src="assets/card-sake-light.svg" width="100%" alt="sake — Terminal coding agent that keeps the cache warm">
+  </picture>
+</a>
 
-```typescript
-const roy = {
-    location: "Waterloo, ON, Canada 🇨🇦",
-    role: "Software Engineer",
-    experience: "16+ years",
-    focus: ["System Architecture", "Full-Stack Development", "Cloud Solutions", "Data Engineering"],
-    background: "Startups → Enterprises → Digital Transformation",
-    passion: "Building scalable systems that solve real-world problems"
-};
-```
+<a href="https://github.com/royisme/qwen-ane-llm">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-qwen-ane-llm-dark.svg">
+    <img src="assets/card-qwen-ane-llm-light.svg" width="100%" alt="qwen-ane-llm — LLM inference on Apple Neural Engine with OpenAI API">
+  </picture>
+</a>
 
-**🎯 What I Do:**
-- 🏗️ Architect scalable microservices and cloud-native applications
-- 🔄 Transform monolithic systems into modern distributed architectures
-- 📊 Develop data-driven solutions with real-time analytics
-- 👥 Lead technical teams and mentor developers
-- 🚀 Drive digital transformation initiatives for industry partners
+### By Domain
 
----
+**Agentic Coding & MCP**
+- **[sake](https://github.com/royisme/sake)** — Async multi-provider terminal coding agent with cache-safe memory <sub>`Python`</sub>
+- **[codebase-rag](https://github.com/royisme/codebase-rag)** — Code knowledge graph RAG over Neo4j with MCP / Web / REST interfaces <sub>`Python` `Neo4j` `MCP`</sub>
+- **[mcp-task-relay](https://github.com/royisme/mcp-task-relay)** — MCP server for scheduler/executor multi-agent workflows <sub>`TypeScript` `MCP`</sub>
+- **[BobaMixer](https://github.com/royisme/BobaMixer)** — Cost-aware routing & budget tracking CLI across AI providers <sub>`Go`</sub>
 
-## 🛠️ Tech Stack
+**On-device AI · Apple Silicon**
+- **[qwen-ane-llm](https://github.com/royisme/qwen-ane-llm)** — High-performance LLM inference on Apple Neural Engine with OpenAI-compatible API <sub>`C++` `ANE`</sub>
+- **[breeze-tts-fast](https://github.com/royisme/breeze-tts-fast)** — Ultra-low-memory Apple Silicon MLX speech engine, CLI & streaming OpenAI server <sub>`Python` `MLX`</sub>
+- **[qwen3-tts-fast](https://github.com/royisme/qwen3-tts-fast)** & **[qwen-speech-mlx](https://github.com/royisme/qwen-speech-mlx)** — Local TTS & ASR services on Apple Silicon powered by Qwen3 and MLX <sub>`Python` `MLX`</sub>
 
-### 💻 Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,java,python,php,cs,html,css" alt="Languages" />
-</p>
+**Products**
+- **[pikabaka](https://github.com/royisme/pikabaka)** — Open-source AI interview copilot & meeting assistant, BYO key or offline Ollama <sub>`TypeScript` `Electron`</sub>
+- **[relire](https://github.com/royisme/relire)** — Open-source French reading & pronunciation trainer for TCF Canada <sub>`TypeScript`</sub>
+- **[lingo](https://github.com/royisme/lingo)** — Learn a language while you code via inline translations under prompts <sub>`TypeScript`</sub>
 
-### 🎨 Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vue,nextjs,tailwind,bootstrap,webpack,vite" alt="Frontend" />
-</p>
+### Latest
 
-### ⚙️ Backend & Frameworks
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,django,spring,dotnet,fastapi" alt="Backend" />
-</p>
+<!--LATEST:START-->
+- **[breeze-tts-fast](https://github.com/royisme/breeze-tts-fast)** — [Initial release: breeze-tts-fast (Q3/Q4 mixed quant, compiled Depth…](https://github.com/royisme/breeze-tts-fast/commit/645369e0eb61bd885fed38006772f33b881e4ce6) <sub>2026-12-27</sub>
+- **[qwen3-tts-fast](https://github.com/royisme/qwen3-tts-fast)** — [Initial release of qwen3-tts-fast (Apple Silicon MLX asymmetric…](https://github.com/royisme/qwen3-tts-fast/commit/da9d1fc5f04348afeff74c1d17e1171de42f9820) <sub>2026-12-24</sub>
+- **[sake](https://github.com/royisme/sake)** — [Preserve force overflow prune and reset side-query ledg…](https://github.com/royisme/sake/commit/500f2485a9730819ea7ded15a2d238bfb3955e96) <sub>2026-12-12</sub>
+- **[relire](https://github.com/royisme/relire)** — [Export a unit's answers as Markdown](https://github.com/royisme/relire/commit/29834bb0f43500196979c9b274d2628cf69e9c9c) <sub>2026-11-29</sub>
+- **[pikabaka](https://github.com/royisme/pikabaka)** — released [V3.5.0](https://github.com/royisme/pikabaka/releases/tag/v3.5.0) <sub>2026-11-12</sub>
+<!--LATEST:END-->
 
-### ☁️ Cloud & DevOps
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,git,github,githubactions" alt="Cloud & DevOps" />
-</p>
+<details>
+<summary>Earlier work (2008–2022) & Education</summary>
 
-### 🗄️ Databases & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,redis,nginx,linux" alt="Databases" />
-</p>
+- **2019–2023 · Digital Transformation & Cloud Architecture** — Smart manufacturing, IoT platforms, cloud migration, and distributed systems modernization.
+- **2014–2019 · Enterprise CRM & Platform Engineering** — Microservices architecture, data pipelines, and cross-regional team leadership.
+- **2008–2014 · Social Networks & Gaming** — High-concurrency consumer platforms serving millions of users.
+- **Education** — Graduate Certificate in Digital Solutions Management, Conestoga College (2023–2024); B.Eng. in Computer Science & Technology, Huazhong University of Science and Technology (2003–2008).
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=royisme&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&card_width=400" alt="GitHub Stats"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=royisme&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8&card_width=400" alt="Top Languages"/>
-</div>
-
-<div align="center">
-  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=royisme&theme=tokyonight&hide_border=true&background=0d1117&stroke=38bdf8&ring=38bdf8&fire=ff6b6b&currStreakLabel=38bdf8" alt="GitHub Streak" />
-</div>
+</details>
 
 ---
 
-## 🌟 Featured Projects
-
-> 🤖 *Auto-updated weekly based on repository activity and engagement*
-
-<!-- FEATURED_PROJECTS_START -->
-
-### 🔷 [pikabaka](https://github.com/royisme/pikabaka)
-**TypeScript • Ai • Ai Assistant • Claude • Cluely Alternative • Electron**
-
-Open-source AI interview copilot & meeting assistant. Real-time transcription, AI-suggested answers, screenshot reasoning. BYO API key, or run fully offline with Ollama. macOS + Windows.
-
-- ⭐ **41** stars | 🔀 **14** forks
-- 📅 Last updated: December 2026
-
----
-
-### 🐍 [sake](https://github.com/royisme/sake)
-**Python**
-
-Asynchronous, multi-provider terminal coding agent with cache-safe memory and composable extensions.
-
-- ⭐ **0** stars | 🔀 **0** forks
-- 📅 Last updated: December 2026
-
----
-
-### ⚡ [qwen-ane-llm](https://github.com/royisme/qwen-ane-llm)
-**C++**
-
-High-performance LLM inference on Apple Neural Engine with OpenAI-compatible API
-
-- ⭐ **2** stars | 🔀 **0** forks
-- 📅 Last updated: November 2026
-
----
-
-### 🐍 [qwen-speech-mlx](https://github.com/royisme/qwen-speech-mlx)
-**Python**
-
-Local TTS + ASR services for Apple Silicon, powered by Qwen3 and MLX
-
-- ⭐ **1** stars | 🔀 **0** forks
-- 📅 Last updated: November 2026
-
----
-
-<!-- FEATURED_PROJECTS_END -->
-
-## 🏆 Achievements
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=royisme&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10&margin-h=10" alt="Trophies" />
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=royisme&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ff6b6b&area=true&area_color=38bdf8" alt="Activity Graph" />
-</div>
-
----
-
-## 🎓 Education
-
-<table>
-<tr>
-<td width="50%">
-
-**Graduate Certificate**
-📚 Digital Solutions Management
-🏫 Conestoga College, ON
-📅 2023-2024
-
-</td>
-<td width="50%">
-
-**Bachelor's Degree**
-📚 Computer Science & Technology
-🏫 Huazhong University of Science and Technology
-📅 2003-2008
-
-</td>
-</tr>
-</table>
-
----
-
-## 💼 Professional Journey
-
-```mermaid
-%%{init: {'theme':'dark'}}%%
-timeline
-    title Career Highlights
-    section Early Career
-        2008-2014 : Social Networks & Gaming
-                  : Built platforms serving millions
-    section Growth
-        2014-2019 : Enterprise CRM Solutions
-                  : Led technical teams
-                  : Microservices architecture
-    section Leadership
-        2019-Present : Digital Transformation
-                     : Smart Manufacturing
-                     : Cloud & Data Solutions
-```
-
-**Career Highlights:**
-- 🌐 Built social networking platforms and gaming systems
-- 🏢 Developed enterprise-scale CRM solutions
-- 🏭 Created smart manufacturing and IoT solutions
-- ☁️ Led cloud migration and digital transformation projects
-- 👥 Mentored teams across multiple countries and cultures
-
----
-
-## 🔥 Recent Activity
-
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
-
----
-
-<div align="center">
-
-### 💬 Let's Connect & Collaborate!
-
-I'm always interested in discussing new opportunities, interesting projects, or tech innovations.
-
-<p>
-  <a href="https://linkedin.com/in/shaoqing-zhu"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:imroybox@gmail.com"><img src="https://img.shields.io/badge/Email-Drop_a_Line-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
----
-
-<sub>⭐️ From [royisme](https://github.com/royisme) | Built with ❤️ using modern GitHub Profile tools</sub>
-
-</div>
+<sub>[royzhu.dev](https://royzhu.dev) · [LinkedIn](https://www.linkedin.com/in/shaoqing-zhu/) · [Email](mailto:imroybox@gmail.com)</sub>
