@@ -58,9 +58,9 @@ Software engineer in Waterloo, ON. After 16 years building large-scale enterpris
 ### Latest
 
 <!--LATEST:START-->
+- **[sake](https://github.com/royisme/sake)** — [Plugin voice input with model revision, and /config (#5)](https://github.com/royisme/sake/commit/439ad36eafa33f7f0ca0a07d78e110f89bcbb54a) <sub>2026-12-27</sub>
 - **[breeze-tts-fast](https://github.com/royisme/breeze-tts-fast)** — [Initial release: breeze-tts-fast (Q3/Q4 mixed quant, compiled Depth…](https://github.com/royisme/breeze-tts-fast/commit/645369e0eb61bd885fed38006772f33b881e4ce6) <sub>2026-12-27</sub>
 - **[qwen3-tts-fast](https://github.com/royisme/qwen3-tts-fast)** — [Initial release of qwen3-tts-fast (Apple Silicon MLX asymmetric…](https://github.com/royisme/qwen3-tts-fast/commit/da9d1fc5f04348afeff74c1d17e1171de42f9820) <sub>2026-12-24</sub>
-- **[sake](https://github.com/royisme/sake)** — [Preserve force overflow prune and reset side-query ledg…](https://github.com/royisme/sake/commit/500f2485a9730819ea7ded15a2d238bfb3955e96) <sub>2026-12-12</sub>
 - **[relire](https://github.com/royisme/relire)** — [Export a unit's answers as Markdown](https://github.com/royisme/relire/commit/29834bb0f43500196979c9b274d2628cf69e9c9c) <sub>2026-11-29</sub>
 - **[pikabaka](https://github.com/royisme/pikabaka)** — released [V3.5.0](https://github.com/royisme/pikabaka/releases/tag/v3.5.0) <sub>2026-11-12</sub>
 <!--LATEST:END-->
