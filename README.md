@@ -5,9 +5,9 @@
   </picture>
 </a>
 
-Software engineer in Waterloo, ON. After 16 years building large-scale enterprise systems, I now build small, sharp tools for AI engineering: agentic coding, MCP protocols, and on-device LLM & speech inference on Apple Silicon.
+Software engineer in Waterloo, ON. After 16 years building large-scale enterprise systems, I now build small, sharp tools for AI engineering: agentic coding, local memory & MCP, and on-device LLM & speech inference on Apple Silicon.
 
-`Python` · `TypeScript` · `C++` · `Go` · `MLX` · `Neo4j` · `MCP` · `Electron`
+`Python` · `TypeScript` · `C++` · `Go` · `MLX` · `ANE` · `MCP` · `Electron`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg">
@@ -39,11 +39,11 @@ Software engineer in Waterloo, ON. After 16 years building large-scale enterpris
 
 ### By Domain
 
-**Agentic Coding & MCP**
+**Agentic Coding**
 - **[sake](https://github.com/royisme/sake)** — Async multi-provider terminal coding agent with cache-safe memory <sub>`Python`</sub>
-- **[codebase-rag](https://github.com/royisme/codebase-rag)** — Code knowledge graph RAG over Neo4j with MCP / Web / REST interfaces <sub>`Python` `Neo4j` `MCP`</sub>
-- **[mcp-task-relay](https://github.com/royisme/mcp-task-relay)** — MCP server for scheduler/executor multi-agent workflows <sub>`TypeScript` `MCP`</sub>
-- **[BobaMixer](https://github.com/royisme/BobaMixer)** — Cost-aware routing & budget tracking CLI across AI providers <sub>`Go`</sub>
+- **[membox](https://github.com/royisme/membox)** — Local knowledge graph & RAG memory layer for coding agents <sub>`Python` `RAG`</sub>
+- **[pia-go](https://github.com/royisme/pia-go)** — Go implementation of `pi-agent`, a multi-provider AI agent framework <sub>`Go`</sub>
+- **[selfwork-plugin](https://github.com/royisme/selfwork-plugin)** — Multi-agent orchestration plugin for Claude Code <sub>`TypeScript`</sub>
 
 **On-device AI · Apple Silicon**
 - **[qwen-ane-llm](https://github.com/royisme/qwen-ane-llm)** — High-performance LLM inference on Apple Neural Engine with OpenAI-compatible API <sub>`C++` `ANE`</sub>

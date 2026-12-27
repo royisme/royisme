@@ -32,9 +32,9 @@ README = ROOT / "README.md"
 AGENTIC, ONDEVICE, SPEECH, PRODUCTS = "Agentic Coding", "On-device AI", "Speech & MLX", "Products"
 DOMAINS = [AGENTIC, ONDEVICE, SPEECH, PRODUCTS]
 DOMAIN_OF = {
-    **dict.fromkeys(["sake", "moziBot", "membox", "agent-skills", "pia-go", "codebase-rag",
-                     "mcp-task-relay", "BobaMixer", "selfwork-plugin", "vibebox",
-                     "openclaw-warden", "groundhog", "Hippomem"], AGENTIC),
+    **dict.fromkeys(["sake", "moziBot", "membox", "agent-skills", "pia-go",
+                     "selfwork-plugin", "vibebox", "openclaw-warden",
+                     "groundhog", "Hippomem"], AGENTIC),
     **dict.fromkeys(["qwen-ane-llm", "qwen3-openai-server-manager"], ONDEVICE),
     **dict.fromkeys(["qwen-speech-mlx", "qwen3-tts-fast", "breeze-tts-fast",
                      "mlx-local-server"], SPEECH),
