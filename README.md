@@ -58,11 +58,11 @@ Software engineer in Waterloo, ON. After 16 years building large-scale enterpris
 ### Latest
 
 <!--LATEST:START-->
+- **[sato-home](https://github.com/royisme/sato-home)** — [The voice agent talks and thinks apart; an interruption stops t…](https://github.com/royisme/sato-home/commit/6c1618dfc85c38fa458b4062223065a6835e9d47) <sub>2026-12-29</sub>
+- **[cohere-asr-nano-zh-en-fr](https://github.com/royisme/cohere-asr-nano-zh-en-fr)** — [Model card: set library\_name to transformers](https://github.com/royisme/cohere-asr-nano-zh-en-fr/commit/3c2ec0d8db993331f76212d9f600056f84f7ac7a) <sub>2026-12-29</sub>
 - **[sake](https://github.com/royisme/sake)** — [Add web search and page reading (#15)](https://github.com/royisme/sake/commit/4c112f4209d1555b6770127784262f64f6c00fc0) <sub>2026-12-28</sub>
-- **[sato-home](https://github.com/royisme/sato-home)** — [Unify bot form model picker and fix expired session Relo…](https://github.com/royisme/sato-home/commit/d53371d1ef5a754f37c5b17c35c154a93cb49fd1) <sub>2026-12-28</sub>
 - **[breeze-tts-fast](https://github.com/royisme/breeze-tts-fast)** — [Initial release: breeze-tts-fast (Q3/Q4 mixed quant, compiled Depth…](https://github.com/royisme/breeze-tts-fast/commit/645369e0eb61bd885fed38006772f33b881e4ce6) <sub>2026-12-27</sub>
 - **[qwen3-tts-fast](https://github.com/royisme/qwen3-tts-fast)** — [Initial release of qwen3-tts-fast (Apple Silicon MLX asymmetric…](https://github.com/royisme/qwen3-tts-fast/commit/da9d1fc5f04348afeff74c1d17e1171de42f9820) <sub>2026-12-24</sub>
-- **[relire](https://github.com/royisme/relire)** — [Export a unit's answers as Markdown](https://github.com/royisme/relire/commit/29834bb0f43500196979c9b274d2628cf69e9c9c) <sub>2026-11-29</sub>
 <!--LATEST:END-->
 
 <details>
