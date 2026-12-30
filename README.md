@@ -58,7 +58,7 @@ Software engineer in Waterloo, ON. After 16 years building large-scale enterpris
 ### Latest
 
 <!--LATEST:START-->
-- **[sato-home](https://github.com/royisme/sato-home)** — [The voice agent talks and thinks apart; an interruption stops t…](https://github.com/royisme/sato-home/commit/6c1618dfc85c38fa458b4062223065a6835e9d47) <sub>2026-12-29</sub>
+- **[sato-home](https://github.com/royisme/sato-home)** — [README, no leftover voice page](https://github.com/royisme/sato-home/commit/5cf44e74d858d252673e998e7e01b865aca38a51) <sub>2026-12-29</sub>
 - **[cohere-asr-nano-zh-en-fr](https://github.com/royisme/cohere-asr-nano-zh-en-fr)** — [Model card: set library\_name to transformers](https://github.com/royisme/cohere-asr-nano-zh-en-fr/commit/3c2ec0d8db993331f76212d9f600056f84f7ac7a) <sub>2026-12-29</sub>
 - **[sake](https://github.com/royisme/sake)** — [Add web search and page reading (#15)](https://github.com/royisme/sake/commit/4c112f4209d1555b6770127784262f64f6c00fc0) <sub>2026-12-28</sub>
 - **[breeze-tts-fast](https://github.com/royisme/breeze-tts-fast)** — [Initial release: breeze-tts-fast (Q3/Q4 mixed quant, compiled Depth…](https://github.com/royisme/breeze-tts-fast/commit/645369e0eb61bd885fed38006772f33b881e4ce6) <sub>2026-12-27</sub>
